@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+
+# Your own mods, and everything exported from the game (game content does not belong in here)
+/mods/
+/models/
+/unpacked/
+/work/
+/*_textures/
+new_textures/
+*.tlmod
+*.glb
+*.pak
+*.psarc
+*.dds
+*.blend
+*.blend[0-9]*
+
+/Screenshot*.png
+
+*.desktop
+*.log
+
+# build files
+/dist/
+*.AppImage
+*.exe
+/build/work/
+
+# Editors and file managers
+.vscode/
+.idea/
+.directory
+*~
